@@ -1,0 +1,9 @@
+Summary,Issue Type,Description,Labels
+"Canvas referral path","Task","GitHub #1. Acceptance: C1 No reaches R-C1 with official ITAC link; tests and demo evidence recorded. Implemented November 8; import date must reflect actual import, not a backdated sprint history.",sprint-1
+"Registration and academic support paths","Task","GitHub #2. Sprint 2 target November 15. Acceptance: all G and A routes match SRS outcomes.",sprint-2
+"Verify Back and Restart across all scenarios","Task","GitHub #3. Canvas checks pass; repeat across registration and academic support in Sprint 2.",sprint-2
+"Demonstrate all scenarios and fallback","Task","GitHub #4. Sprint 3 target November 22. Acceptance: all supported routes and fallback demonstrated.",sprint-3
+"Verify official resource links","Task","GitHub #5. Six Canvas/fallback sources reviewed November 8; complete all eleven before final delivery.",sprint-3
+"Record test results and resolve defects","Task","GitHub #6. November 23–29 test report. Include Firefox, screen reader, 375/1280 layouts, timing and privacy audit.",test-report
+"Prepare final demonstration","Task","GitHub #7. December 10 target; demonstrate approved scope and known limits.",final
+"Resolve Hub integration and approved scope","Task","Clarify three versus six scenarios; obtain Team 1 resource IDs and simulated case-status interface; confirm instructor tracker access.",integration
