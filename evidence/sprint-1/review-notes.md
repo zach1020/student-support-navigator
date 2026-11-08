@@ -26,3 +26,7 @@ Public pages checked November 8 for availability and relevance: RES-01 ITAC (tec
 ## Review decisions proposed for owner confirmation
 
 Retain the static architecture and in-memory state. Carry registration and academic support to Sprint 2 (Nov 15). Keep optional visual enhancements behind required scope and integration. Resolve Jira access, instructor repository access, Hub contract and scope before claiming final product acceptance. Record wider compatibility/accessibility checks in the test-report milestone.
+
+## Owner decision after review
+
+November 8: the project owner selected continued use of the existing GitHub Projects board instead of Jira. The working tracker is therefore GitHub Issues/Projects. Instructor acceptance of this substitution remains unconfirmed because the assignment names Jira. No further Jira provisioning is planned for this packet. The Jira import CSV remains an unused contingency.
