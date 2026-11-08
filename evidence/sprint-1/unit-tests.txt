@@ -1,0 +1,23 @@
+✔ sign-in failure (0.748ms)
+✔ working access (0.092208ms)
+✔ missing material (0.05925ms)
+✔ enrolled missing course (0.065542ms)
+✔ not enrolled (0.058958ms)
+✔ enrollment unknown (0.046542ms)
+✔ back restores selection and changed answer discards abandoned branch (0.747542ms)
+✔ restart and home erase answers (0.125959ms)
+✔ fallback from every question restores its originating answer (0.088333ms)
+✔ invalid destination falls back (0.164875ms)
+✔ invalid selection leaves state unchanged (0.077292ms)
+✔ new session never restores previous answers (0.057333ms)
+✔ all Canvas nodes resolve and terminate (0.256292ms)
+✔ validator rejects dangling routes, cycles and unreachable content (0.232125ms)
+✔ each outcome references official HTTPS resources (0.121584ms)
+ℹ tests 15
+ℹ suites 0
+ℹ pass 15
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 84.338333
