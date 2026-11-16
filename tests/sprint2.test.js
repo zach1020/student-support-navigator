@@ -1,0 +1,11 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {Navigator,validate} from '../src/controller.js';
+import {nodes,scenarios} from '../src/content.js';
+const routes=[['registration',[1],'R-G1'],['registration',[2],'R-G2'],['registration',[0,0],'R-G3'],['registration',[0,1],'R-G4'],['registration',[0,2],'R-G4'],['academic',[1],'R-A1'],['academic',[2],'R-A2'],['academic',[0,0],'R-A3'],['academic',[0,1],'R-A4'],['academic',[0,2],'R-A5']];
+for(const [s,answers,outcome] of routes) test(`${s} ${answers} reaches ${outcome}`,()=>{const n=new Navigator();n.start(s);for(const a of answers)n.choose(a);assert.equal(n.current,outcome);n.back();assert.equal(n.selected,answers.at(-1));n.restart();assert.equal(n.current,scenarios[s].start);assert.deepEqual(n.history,[]);assert.equal(n.selected,null);});
+for(const s of Object.keys(scenarios)) test(`${s} switching clears previous answers`,()=>{const n=new Navigator();n.start('academic');n.choose(0);n.choose(2);n.start(s);assert.equal(n.current,scenarios[s].start);assert.equal(n.selected,null);assert.deepEqual(n.history,[]);n.home();assert.equal(n.scenario,null);});
+test('every question supports fallback, back and scenario restart',()=>{for(const [s,path] of [['registration',[]],['registration',[0]],['academic',[]],['academic',[0]]]){const n=new Navigator();n.start(s);path.forEach(a=>n.choose(a));const origin=n.current;const choice=nodes[origin].choices.findIndex(c=>c.label==='My issue is not covered');n.choose(choice);assert.equal(n.current,'fallback');n.back();assert.equal(n.current,origin);assert.equal(n.selected,choice);n.restart();assert.equal(n.current,scenarios[s].start);}});
+test('academic branch change discards subject answer',()=>{const n=new Navigator();n.start('academic');n.choose(0);n.choose(2);n.back();n.back();n.choose(1);assert.equal(n.current,'R-A1');assert.deepEqual(n.history,[{node:'A1',selected:1}]);});
+test('invalid scenario leaves valid session intact',()=>{const n=new Navigator();n.start('registration');n.choose(0);const before=JSON.stringify(n);assert.equal(n.start('missing'),false);assert.equal(JSON.stringify(n),before);});
+test('all three scenario graphs resolve and terminate',()=>assert.deepEqual(validate(nodes),[]));

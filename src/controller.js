@@ -1,8 +1,11 @@
-import {nodes} from './content.js';
+import {nodes, scenarios} from './content.js';
 export class Navigator {
  constructor(catalog = nodes) { this.catalog = catalog; this.home(); }
- home() { this.current = null; this.history = []; this.selected = null; }
- start() { this.current = 'C1'; this.history = []; this.selected = null; }
+ home() { this.scenario = null; this.current = null; this.history = []; this.selected = null; }
+ start(scenario = 'canvas') {
+  if (!Object.hasOwn(scenarios, scenario)) return false;
+  this.scenario = scenario; this.current = scenarios[scenario].start; this.history = []; this.selected = null; return true;
+ }
  choose(index) {
   const choice = this.catalog[this.current]?.choices?.[index];
   if (!choice) return false;
@@ -15,7 +18,7 @@ export class Navigator {
   const frame = this.history.pop();
   if (frame) { this.current = frame.node; this.selected = frame.selected; }
  }
- restart() { this.start(); }
+ restart() { if (this.scenario) this.start(this.scenario); }
 }
 export function validate(catalog) {
  const errors = [], reached = new Set();
@@ -29,7 +32,7 @@ export function validate(catalog) {
    for (const c of node.choices) visit(c.target, new Set([...path,id]));
   } else if (!node.action || !node.refs?.length) errors.push(`Incomplete result: ${id}`);
  }
- visit('C1',new Set());
+ for (const scenario of Object.values(scenarios)) visit(scenario.start,new Set());
  for (const id of Object.keys(catalog)) if (!reached.has(id)) errors.push(`Unreachable: ${id}`);
  return errors;
 }

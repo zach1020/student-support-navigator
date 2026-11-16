@@ -1,6 +1,6 @@
 # Student Support Navigator
 
-CS 5391 solo project by Zachary Bohl. Sprint 1 implements the Canvas scenario from SRS v1.0: four questions, six referrals, and fallback help. Registration and academic support remain planned for Sprint 2.
+CS 5391 solo project by Zachary Bohl. Sprint 2 extends SRS v1.0 to all three scenarios: eight questions, fifteen referrals, and shared fallback help. The extension was implemented and verified on November 16, 2026, after the November 15 deadline.
 
 ## Run and test
 
@@ -19,6 +19,7 @@ ES modules must be served over HTTP; opening index.html directly as a file is un
 - `src/content.js`: SRS question IDs, routing, referrals, and official resource URLs.
 - `src/controller.js`: in-memory navigation history and a graph validator.
 - `src/app.js`: accessible form rendering and navigation controls.
+- `tests/sprint2.test.js`: registration and academic routes, scenario switching, active-scenario restart, and fallback.
 - `tests/navigation.test.js`: six referral routes, history, reset, fallback, invalid input, catalog structure, and resource references.
 - `evidence/sprint-1/`: test output, walkthrough screenshots, backlog snapshot and review notes.
 
@@ -41,3 +42,7 @@ Hub integration, Team 1 resource-ID mapping, and simulated case-status tracking 
 5. Back twice restores C2 No. Change to Yes. Expect C3 with no answer selected.
 6. Choose My issue is not covered. Expect general support with Back, Restart and Return to Scenarios.
 7. Reload. Expect the initial scenario-selection screen.
+
+## Sprint 2 review
+
+See `evidence/sprint-2/review-notes.md` for verified results, limitations and final-sprint priorities. Run `node --test tests/*.test.js`: 32 tests pass. This branch is a review candidate; it does not establish instructor approval or completed Hub integration.

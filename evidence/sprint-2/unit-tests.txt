@@ -1,0 +1,40 @@
+✔ sign-in failure (0.665416ms)
+✔ working access (0.096917ms)
+✔ missing material (0.067458ms)
+✔ enrolled missing course (0.056375ms)
+✔ not enrolled (0.063459ms)
+✔ enrollment unknown (0.054334ms)
+✔ back restores selection and changed answer discards abandoned branch (0.471459ms)
+✔ restart and home erase answers (0.094167ms)
+✔ fallback from every question restores its originating answer (0.088708ms)
+✔ invalid destination falls back (0.654ms)
+✔ invalid selection leaves state unchanged (0.148125ms)
+✔ new session never restores previous answers (0.070833ms)
+✔ all Canvas nodes resolve and terminate (0.167958ms)
+✔ validator rejects dangling routes, cycles and unreachable content (0.879959ms)
+✔ each outcome references official HTTPS resources (0.206334ms)
+✔ registration 1 reaches R-G1 (1.22825ms)
+✔ registration 2 reaches R-G2 (0.080375ms)
+✔ registration 0,0 reaches R-G3 (0.062458ms)
+✔ registration 0,1 reaches R-G4 (0.049583ms)
+✔ registration 0,2 reaches R-G4 (0.060542ms)
+✔ academic 1 reaches R-A1 (0.047167ms)
+✔ academic 2 reaches R-A2 (0.077041ms)
+✔ academic 0,0 reaches R-A3 (0.052917ms)
+✔ academic 0,1 reaches R-A4 (0.07ms)
+✔ academic 0,2 reaches R-A5 (0.105791ms)
+✔ canvas switching clears previous answers (0.076042ms)
+✔ registration switching clears previous answers (0.056375ms)
+✔ academic switching clears previous answers (0.036334ms)
+✔ every question supports fallback, back and scenario restart (0.094666ms)
+✔ academic branch change discards subject answer (0.119708ms)
+✔ invalid scenario leaves valid session intact (0.761209ms)
+✔ all three scenario graphs resolve and terminate (0.332375ms)
+ℹ tests 32
+ℹ suites 0
+ℹ pass 32
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 74.303625
