@@ -34,4 +34,4 @@ Issue #9 remains open: approved scenario count, real Hub interface, Team 1 ID ca
 
 ## Review and publication status
 
-The work is a review candidate on codex/sprint-2-review. Original issues remain open until accepted; no merge or Canvas submission is claimed. The guide download was blocked by Chrome (ERR_BLOCKED_BY_CLIENT), and no Sprint 2 rubric control was exposed on the assignment page. Rubric/guide review remains a pre-submission check.
+The work is a review candidate on codex/sprint-2-review. Original issues remain open until accepted; no merge or Canvas submission is claimed. The guide was subsequently supplied as a DOCX and reviewed on November 16. Packet version 1.1 adds a decision log and ranked, bounded follow-up tasks. No Sprint 2 rubric control was exposed on the assignment page; rubric review remains a pre-submission check.
