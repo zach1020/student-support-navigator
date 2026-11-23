@@ -1,0 +1,32 @@
+[
+  {
+    "scenario": "Canvas access or missing course",
+    "restored": "My issue is not covered",
+    "checked": false,
+    "focused": "H1",
+    "scroll": 1280,
+    "title": "Can you sign in to Canvas?",
+    "width": 1280,
+    "backDisabled": true
+  },
+  {
+    "scenario": "Course registration",
+    "restored": "My issue is not covered",
+    "checked": false,
+    "focused": "H1",
+    "scroll": 1280,
+    "title": "What is preventing you from registering?",
+    "width": 1280,
+    "backDisabled": true
+  },
+  {
+    "scenario": "Academic support",
+    "restored": "My issue is not covered",
+    "checked": false,
+    "focused": "H1",
+    "scroll": 1280,
+    "title": "What type of academic help do you need?",
+    "width": 1280,
+    "backDisabled": true
+  }
+]
