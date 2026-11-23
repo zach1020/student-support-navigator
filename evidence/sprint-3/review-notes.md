@@ -52,3 +52,7 @@ Owner: Zachary Bohl. November 23: establish a test baseline and record scope/Hub
 Entry criteria: fixed commit, reproducible setup, passing unit/catalog checks, documented expected outcomes and declared exclusions. Exit criteria: all agreed cases pass; no open critical/high defects; accessibility/privacy/performance results recorded; accepted exceptions identify approver and rationale; integration remains blocked until actual interfaces are available.
 
 Reproduce: serve this repository over HTTP, open the local page, run node --test tests/*.test.js and node scripts/validate.mjs. Browser route answer arrays use zero-based radio indices. Reset to scenario selection before each route. Never enter real student data.
+
+## Post-review release update
+
+On November 22 the owner authorized merging PR #12 and submitting packet version 1.1. PR #12 merged as 021266d57db98b8b3b07cf9d46d0958253c11fc9. This supersedes the pre-merge review status above; remaining Hub and formal testing limitations are unchanged.
