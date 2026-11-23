@@ -1,0 +1,101 @@
+[
+  {
+    "id": "RES-01",
+    "title": "IT Assistance Center",
+    "url": "https://itac.txst.edu/",
+    "reviewed": "2026-11-22",
+    "method": "public page retrieval and content review; may be cached",
+    "relevance": "IT support and account assistance",
+    "limit": "No authenticated transaction or live service availability test"
+  },
+  {
+    "id": "RES-02",
+    "title": "Canvas Frequently Asked Questions",
+    "url": "https://services.txst.edu/TDClient/39/ITAC/KB/Article/134/Canvas-Frequently-Asked-Questions",
+    "reviewed": "2026-11-22",
+    "method": "public page retrieval and content review; may be cached",
+    "relevance": "Canvas guidance and missing-course troubleshooting",
+    "limit": "No authenticated transaction or live service availability test"
+  },
+  {
+    "id": "RES-03",
+    "title": "Student Registration",
+    "url": "https://onestop.txst.edu/registrar/student-registration.html",
+    "reviewed": "2026-11-22",
+    "method": "public page retrieval and content review; may be cached",
+    "relevance": "Registration and Self-Service entry points",
+    "limit": "No authenticated transaction or live service availability test"
+  },
+  {
+    "id": "RES-06",
+    "title": "Academic Advising registration support",
+    "url": "https://advising.txst.edu/registration.html",
+    "reviewed": "2026-11-22",
+    "method": "public page retrieval and content review; may be cached",
+    "relevance": "Registration contact routing",
+    "limit": "No authenticated transaction or live service availability test"
+  },
+  {
+    "id": "RES-04",
+    "title": "Registration Holds",
+    "url": "https://onestop.txst.edu/registrar/student-registration/registration-holds.html",
+    "reviewed": "2026-11-22",
+    "method": "public page retrieval and content review; may be cached",
+    "relevance": "Holds and responsible offices",
+    "limit": "No authenticated transaction or live service availability test"
+  },
+  {
+    "id": "RES-05",
+    "title": "Waitlist for a Course",
+    "url": "https://onestop.txst.edu/registrar/student-registration/waitlist.html",
+    "reviewed": "2026-11-22",
+    "method": "public page retrieval and content review; may be cached",
+    "relevance": "Waitlist process; no seat guarantee",
+    "limit": "No authenticated transaction or live service availability test"
+  },
+  {
+    "id": "RES-07",
+    "title": "University Writing Center",
+    "url": "https://www.writingcenter.txst.edu/",
+    "reviewed": "2026-11-22",
+    "method": "public page retrieval and content review; may be cached",
+    "relevance": "Writing support and booking entry point",
+    "limit": "No authenticated transaction or live service availability test"
+  },
+  {
+    "id": "RES-08",
+    "title": "Meet with a Success Coach",
+    "url": "https://www.txst.edu/slac/coaching/appointments.html",
+    "reviewed": "2026-11-22",
+    "method": "public page retrieval and content review; may be cached",
+    "relevance": "Success coaching appointments",
+    "limit": "No authenticated transaction or live service availability test"
+  },
+  {
+    "id": "RES-09",
+    "title": "Student Learning Assistance Center",
+    "url": "https://www.txst.edu/slac.html",
+    "reviewed": "2026-11-22",
+    "method": "public page retrieval and content review; may be cached",
+    "relevance": "Tutoring and academic support",
+    "limit": "No authenticated transaction or live service availability test"
+  },
+  {
+    "id": "RES-10",
+    "title": "Texas State Resources",
+    "url": "https://www.txst.edu/Resources.html",
+    "reviewed": "2026-11-22",
+    "method": "public page retrieval and content review; may be cached",
+    "relevance": "General university resource directory",
+    "limit": "No authenticated transaction or live service availability test"
+  },
+  {
+    "id": "RES-11",
+    "title": "Campus Directory (university login required)",
+    "url": "https://services.txst.edu/TDClient/39/ITAC/Requests/Service/555/Campus-Directory",
+    "reviewed": "2026-11-22",
+    "method": "public page retrieval and content review; may be cached",
+    "relevance": "Directory service; login required for directory search",
+    "limit": "No authenticated transaction or live service availability test"
+  }
+]

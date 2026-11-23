@@ -1,0 +1,8 @@
+Issue,Before,Review candidate,Next action,Owner
+2,Open planned Sprint 2,Implementation and route tests ready,Review and merge then close,Zachary Bohl
+3,Open Canvas-only evidence,All-scenario controller tests and sampled Chrome checks ready,Complete remaining UI acceptance and review,Zachary Bohl
+4,Open Sprint 3,Three scenarios implemented,Record full all-scenario demonstration by Nov 22,Zachary Bohl
+5,Open Sprint 3,Five new resources checked Nov 16,Recheck all eleven links by Nov 22,Zachary Bohl
+6,Open test milestone,32 passing tests plus sampled Chrome checks,Complete quality matrix and defect retests by Nov 29,Zachary Bohl
+7,Open final demonstration,Sprint 2 reproduction steps available,Prepare final demonstration by Dec 10,Zachary Bohl
+9,Open Sprint 2,Dependency blocker remains,Resolve scope and Hub contract first in final sprint,Zachary Bohl
