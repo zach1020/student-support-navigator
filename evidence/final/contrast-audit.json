@@ -1,0 +1,90 @@
+[
+  {
+    "element": "Body text on page background",
+    "fg": "#202c32",
+    "bg": "#f5f4ef",
+    "ratio": 12.99,
+    "threshold": 4.5,
+    "pass": true
+  },
+  {
+    "element": "Intro paragraph on page background",
+    "fg": "#45555c",
+    "bg": "#f5f4ef",
+    "ratio": 7.04,
+    "threshold": 4.5,
+    "pass": true
+  },
+  {
+    "element": "Context / privacy / footer text on page background",
+    "fg": "#526159",
+    "bg": "#f5f4ef",
+    "ratio": 5.94,
+    "threshold": 4.5,
+    "pass": true
+  },
+  {
+    "element": "Eyebrow heading on page background",
+    "fg": "#37604d",
+    "bg": "#f5f4ef",
+    "ratio": 6.48,
+    "threshold": 4.5,
+    "pass": true
+  },
+  {
+    "element": "Primary button text on primary button bg",
+    "fg": "#ffffff",
+    "bg": "#224c3b",
+    "ratio": 9.7,
+    "threshold": 4.5,
+    "pass": true
+  },
+  {
+    "element": "Secondary button text on page background",
+    "fg": "#254b3b",
+    "bg": "#f5f4ef",
+    "ratio": 8.88,
+    "threshold": 4.5,
+    "pass": true
+  },
+  {
+    "element": "Hub header link text on header white bg",
+    "fg": "#224c3b",
+    "bg": "#ffffff",
+    "ratio": 9.7,
+    "threshold": 4.5,
+    "pass": true
+  },
+  {
+    "element": "Badge text on badge pill bg",
+    "fg": "#254b3b",
+    "bg": "#e9f1ed",
+    "ratio": 8.5,
+    "threshold": 4.5,
+    "pass": true
+  },
+  {
+    "element": "Resource link text on white card bg",
+    "fg": "#224c3b",
+    "bg": "#ffffff",
+    "ratio": 9.7,
+    "threshold": 4.5,
+    "pass": true
+  },
+  {
+    "element": "Choice text on selected choice bg",
+    "fg": "#202c32",
+    "bg": "#e5efe9",
+    "ratio": 12.16,
+    "threshold": 4.5,
+    "pass": true
+  },
+  {
+    "element": "Focus outline on white bg (UI component 3:1)",
+    "fg": "#9c5200",
+    "bg": "#ffffff",
+    "ratio": 5.8,
+    "threshold": 3.0,
+    "pass": true
+  }
+]

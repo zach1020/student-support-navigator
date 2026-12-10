@@ -1,0 +1,546 @@
+{
+  "timestamp": "2026-12-10T16:40:52-0600",
+  "environment": {
+    "os": "27.2.1",
+    "build": "26B131",
+    "arch": "arm64",
+    "node": "v22.23.5",
+    "chrome": "Google Chrome 159.0.8154.58"
+  },
+  "hub_integration": {
+    "hub_url": "https://zaeroni.github.io/student-resource-navigator/student-success-hub/",
+    "hub_title": "Student Success Hub | Texas State University",
+    "hub_links_to_navigator": true,
+    "navigator_links_to_hub": true
+  },
+  "routes": {
+    "total": 17,
+    "passed": 17,
+    "cases": [
+      {
+        "scenario": "Canvas",
+        "answers": [
+          1
+        ],
+        "expected": "Get help signing in",
+        "actual": "Get help signing in",
+        "h1_focused": true,
+        "pass": true
+      },
+      {
+        "scenario": "Canvas",
+        "answers": [
+          0,
+          0,
+          0
+        ],
+        "expected": "Your course access appears to be working",
+        "actual": "Your course access appears to be working",
+        "h1_focused": true,
+        "pass": true
+      },
+      {
+        "scenario": "Canvas",
+        "answers": [
+          0,
+          0,
+          1
+        ],
+        "expected": "Ask about unavailable course material",
+        "actual": "Ask about unavailable course material",
+        "h1_focused": true,
+        "pass": true
+      },
+      {
+        "scenario": "Canvas",
+        "answers": [
+          0,
+          1,
+          0
+        ],
+        "expected": "Ask about course availability",
+        "actual": "Ask about course availability",
+        "h1_focused": true,
+        "pass": true
+      },
+      {
+        "scenario": "Canvas",
+        "answers": [
+          0,
+          1,
+          1
+        ],
+        "expected": "Clarify your enrollment",
+        "actual": "Clarify your enrollment",
+        "h1_focused": true,
+        "pass": true
+      },
+      {
+        "scenario": "Canvas",
+        "answers": [
+          0,
+          1,
+          2
+        ],
+        "expected": "Check your official enrollment",
+        "actual": "Check your official enrollment",
+        "h1_focused": true,
+        "pass": true
+      },
+      {
+        "scenario": "Registration",
+        "answers": [
+          1
+        ],
+        "expected": "Review closed course and waitlist options",
+        "actual": "Review closed course and waitlist options",
+        "h1_focused": true,
+        "pass": true
+      },
+      {
+        "scenario": "Registration",
+        "answers": [
+          2
+        ],
+        "expected": "Clarify a prerequisite or permission requirement",
+        "actual": "Clarify a prerequisite or permission requirement",
+        "h1_focused": true,
+        "pass": true
+      },
+      {
+        "scenario": "Registration",
+        "answers": [
+          0,
+          0
+        ],
+        "expected": "Contact the office named in your hold notice",
+        "actual": "Contact the office named in your hold notice",
+        "h1_focused": true,
+        "pass": true
+      },
+      {
+        "scenario": "Registration",
+        "answers": [
+          0,
+          1
+        ],
+        "expected": "Get help identifying your registration hold",
+        "actual": "Get help identifying your registration hold",
+        "h1_focused": true,
+        "pass": true
+      },
+      {
+        "scenario": "Registration",
+        "answers": [
+          0,
+          2
+        ],
+        "expected": "Get help identifying your registration hold",
+        "actual": "Get help identifying your registration hold",
+        "h1_focused": true,
+        "pass": true
+      },
+      {
+        "scenario": "Academic",
+        "answers": [
+          1
+        ],
+        "expected": "Get writing support",
+        "actual": "Get writing support",
+        "h1_focused": true,
+        "pass": true
+      },
+      {
+        "scenario": "Academic",
+        "answers": [
+          2
+        ],
+        "expected": "Get help with workload and study habits",
+        "actual": "Get help with workload and study habits",
+        "h1_focused": true,
+        "pass": true
+      },
+      {
+        "scenario": "Academic",
+        "answers": [
+          0,
+          0
+        ],
+        "expected": "Clarify assignment instructions",
+        "actual": "Clarify assignment instructions",
+        "h1_focused": true,
+        "pass": true
+      },
+      {
+        "scenario": "Academic",
+        "answers": [
+          0,
+          1
+        ],
+        "expected": "Find subject tutoring",
+        "actual": "Find subject tutoring",
+        "h1_focused": true,
+        "pass": true
+      },
+      {
+        "scenario": "Academic",
+        "answers": [
+          0,
+          2
+        ],
+        "expected": "Combine instructor guidance and tutoring",
+        "actual": "Combine instructor guidance and tutoring",
+        "h1_focused": true,
+        "pass": true
+      },
+      {
+        "scenario": "Fallback",
+        "answers": [
+          3
+        ],
+        "expected": "Find general support",
+        "actual": "Find general support",
+        "h1_focused": true,
+        "pass": true
+      }
+    ]
+  },
+  "responsive": {
+    "distinct_screens_checked": 25,
+    "desktop_1280_all_pass": true,
+    "mobile_375_all_pass": true,
+    "screens": {
+      "Where do you need help?": {
+        "desktop_1280": {
+          "scrollWidth": 1280,
+          "innerWidth": 1280,
+          "overflow": false
+        },
+        "mobile_375": {
+          "scrollWidth": 375,
+          "innerWidth": 375,
+          "overflow": false
+        }
+      },
+      "Can you sign in to Canvas?": {
+        "desktop_1280": {
+          "scrollWidth": 1280,
+          "innerWidth": 1280,
+          "overflow": false
+        },
+        "mobile_375": {
+          "scrollWidth": 375,
+          "innerWidth": 375,
+          "overflow": false
+        }
+      },
+      "Get help signing in": {
+        "desktop_1280": {
+          "scrollWidth": 1280,
+          "innerWidth": 1280,
+          "overflow": false
+        },
+        "mobile_375": {
+          "scrollWidth": 375,
+          "innerWidth": 375,
+          "overflow": false
+        }
+      },
+      "Is the course visible in your course list, including All Courses?": {
+        "desktop_1280": {
+          "scrollWidth": 1280,
+          "innerWidth": 1280,
+          "overflow": false
+        },
+        "mobile_375": {
+          "scrollWidth": 375,
+          "innerWidth": 375,
+          "overflow": false
+        }
+      },
+      "Can you open the course and access the expected material?": {
+        "desktop_1280": {
+          "scrollWidth": 1280,
+          "innerWidth": 1280,
+          "overflow": false
+        },
+        "mobile_375": {
+          "scrollWidth": 375,
+          "innerWidth": 375,
+          "overflow": false
+        }
+      },
+      "Your course access appears to be working": {
+        "desktop_1280": {
+          "scrollWidth": 1280,
+          "innerWidth": 1280,
+          "overflow": false
+        },
+        "mobile_375": {
+          "scrollWidth": 375,
+          "innerWidth": 375,
+          "overflow": false
+        }
+      },
+      "Ask about unavailable course material": {
+        "desktop_1280": {
+          "scrollWidth": 1280,
+          "innerWidth": 1280,
+          "overflow": false
+        },
+        "mobile_375": {
+          "scrollWidth": 375,
+          "innerWidth": 375,
+          "overflow": false
+        }
+      },
+      "Does your official registration record show that you are enrolled in the course?": {
+        "desktop_1280": {
+          "scrollWidth": 1280,
+          "innerWidth": 1280,
+          "overflow": false
+        },
+        "mobile_375": {
+          "scrollWidth": 375,
+          "innerWidth": 375,
+          "overflow": false
+        }
+      },
+      "Ask about course availability": {
+        "desktop_1280": {
+          "scrollWidth": 1280,
+          "innerWidth": 1280,
+          "overflow": false
+        },
+        "mobile_375": {
+          "scrollWidth": 375,
+          "innerWidth": 375,
+          "overflow": false
+        }
+      },
+      "Clarify your enrollment": {
+        "desktop_1280": {
+          "scrollWidth": 1280,
+          "innerWidth": 1280,
+          "overflow": false
+        },
+        "mobile_375": {
+          "scrollWidth": 375,
+          "innerWidth": 375,
+          "overflow": false
+        }
+      },
+      "Check your official enrollment": {
+        "desktop_1280": {
+          "scrollWidth": 1280,
+          "innerWidth": 1280,
+          "overflow": false
+        },
+        "mobile_375": {
+          "scrollWidth": 375,
+          "innerWidth": 375,
+          "overflow": false
+        }
+      },
+      "What is preventing you from registering?": {
+        "desktop_1280": {
+          "scrollWidth": 1280,
+          "innerWidth": 1280,
+          "overflow": false
+        },
+        "mobile_375": {
+          "scrollWidth": 375,
+          "innerWidth": 375,
+          "overflow": false
+        }
+      },
+      "Review closed course and waitlist options": {
+        "desktop_1280": {
+          "scrollWidth": 1280,
+          "innerWidth": 1280,
+          "overflow": false
+        },
+        "mobile_375": {
+          "scrollWidth": 375,
+          "innerWidth": 375,
+          "overflow": false
+        }
+      },
+      "Clarify a prerequisite or permission requirement": {
+        "desktop_1280": {
+          "scrollWidth": 1280,
+          "innerWidth": 1280,
+          "overflow": false
+        },
+        "mobile_375": {
+          "scrollWidth": 375,
+          "innerWidth": 375,
+          "overflow": false
+        }
+      },
+      "Does the hold notice identify an office to contact?": {
+        "desktop_1280": {
+          "scrollWidth": 1280,
+          "innerWidth": 1280,
+          "overflow": false
+        },
+        "mobile_375": {
+          "scrollWidth": 375,
+          "innerWidth": 375,
+          "overflow": false
+        }
+      },
+      "Contact the office named in your hold notice": {
+        "desktop_1280": {
+          "scrollWidth": 1280,
+          "innerWidth": 1280,
+          "overflow": false
+        },
+        "mobile_375": {
+          "scrollWidth": 375,
+          "innerWidth": 375,
+          "overflow": false
+        }
+      },
+      "Get help identifying your registration hold": {
+        "desktop_1280": {
+          "scrollWidth": 1280,
+          "innerWidth": 1280,
+          "overflow": false
+        },
+        "mobile_375": {
+          "scrollWidth": 375,
+          "innerWidth": 375,
+          "overflow": false
+        }
+      },
+      "What type of academic help do you need?": {
+        "desktop_1280": {
+          "scrollWidth": 1280,
+          "innerWidth": 1280,
+          "overflow": false
+        },
+        "mobile_375": {
+          "scrollWidth": 375,
+          "innerWidth": 375,
+          "overflow": false
+        }
+      },
+      "Get writing support": {
+        "desktop_1280": {
+          "scrollWidth": 1280,
+          "innerWidth": 1280,
+          "overflow": false
+        },
+        "mobile_375": {
+          "scrollWidth": 375,
+          "innerWidth": 375,
+          "overflow": false
+        }
+      },
+      "Get help with workload and study habits": {
+        "desktop_1280": {
+          "scrollWidth": 1280,
+          "innerWidth": 1280,
+          "overflow": false
+        },
+        "mobile_375": {
+          "scrollWidth": 375,
+          "innerWidth": 375,
+          "overflow": false
+        }
+      },
+      "Is your question mainly about assignment instructions or understanding the subject?": {
+        "desktop_1280": {
+          "scrollWidth": 1280,
+          "innerWidth": 1280,
+          "overflow": false
+        },
+        "mobile_375": {
+          "scrollWidth": 375,
+          "innerWidth": 375,
+          "overflow": false
+        }
+      },
+      "Clarify assignment instructions": {
+        "desktop_1280": {
+          "scrollWidth": 1280,
+          "innerWidth": 1280,
+          "overflow": false
+        },
+        "mobile_375": {
+          "scrollWidth": 375,
+          "innerWidth": 375,
+          "overflow": false
+        }
+      },
+      "Find subject tutoring": {
+        "desktop_1280": {
+          "scrollWidth": 1280,
+          "innerWidth": 1280,
+          "overflow": false
+        },
+        "mobile_375": {
+          "scrollWidth": 375,
+          "innerWidth": 375,
+          "overflow": false
+        }
+      },
+      "Combine instructor guidance and tutoring": {
+        "desktop_1280": {
+          "scrollWidth": 1280,
+          "innerWidth": 1280,
+          "overflow": false
+        },
+        "mobile_375": {
+          "scrollWidth": 375,
+          "innerWidth": 375,
+          "overflow": false
+        }
+      },
+      "Find general support": {
+        "desktop_1280": {
+          "scrollWidth": 1280,
+          "innerWidth": 1280,
+          "overflow": false
+        },
+        "mobile_375": {
+          "scrollWidth": 375,
+          "innerWidth": 375,
+          "overflow": false
+        }
+      }
+    }
+  },
+  "performance_nfr05": {
+    "transitions_measured": 50,
+    "min_ms": 0.2,
+    "median_ms": 0.4,
+    "p95_ms": 0.8,
+    "max_ms": 3.4,
+    "target_ms": 1000,
+    "pass": true
+  },
+  "privacy_nfr06": {
+    "localStorageKeys": 0,
+    "sessionStorageKeys": 0,
+    "cookies": "",
+    "outbound_requests_during_navigation": [],
+    "console_errors_or_warnings": 0,
+    "pass": true
+  },
+  "accessibility_dom": {
+    "lang": "en",
+    "hasHeader": true,
+    "hasMain": true,
+    "hasFooter": true,
+    "hasNavAria": "Question navigation",
+    "hasFieldset": true,
+    "hasLegend": "Choose one answer",
+    "allRadiosLabeled": true,
+    "hubLinkPresent": true,
+    "focusableElements": 8
+  },
+  "contrast_all_pass": true,
+  "live_links_all_ok": true
+}

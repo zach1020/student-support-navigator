@@ -1,0 +1,119 @@
+[
+  {
+    "id": "HUB",
+    "name": "Student Success Hub (Team Integration)",
+    "url": "https://zaeroni.github.io/student-resource-navigator/student-success-hub/",
+    "status": 200,
+    "final_url": "https://zaeroni.github.io/student-resource-navigator/student-success-hub/",
+    "elapsed_ms": 74.9,
+    "ok": true
+  },
+  {
+    "id": "APP",
+    "name": "Student Support Navigator (GitHub Pages)",
+    "url": "https://zach1020.github.io/student-support-navigator/",
+    "status": 200,
+    "final_url": "https://zach1020.github.io/student-support-navigator/",
+    "elapsed_ms": 80.6,
+    "ok": true
+  },
+  {
+    "id": "RES-01",
+    "name": "IT Assistance Center",
+    "url": "https://itac.txst.edu/",
+    "status": 200,
+    "final_url": "https://itac.txst.edu/",
+    "elapsed_ms": 486.2,
+    "ok": true
+  },
+  {
+    "id": "RES-02",
+    "name": "Canvas Frequently Asked Questions",
+    "url": "https://services.txst.edu/TDClient/39/ITAC/KB/Article/134/Canvas-Frequently-Asked-Questions",
+    "status": 200,
+    "final_url": "https://services.txst.edu/TDClient/39/ITAC/KB/Article/134/Canvas-Frequently-Asked-Questions",
+    "elapsed_ms": 328.3,
+    "ok": true
+  },
+  {
+    "id": "RES-03",
+    "name": "Student Registration",
+    "url": "https://onestop.txst.edu/registrar/student-registration.html",
+    "status": 200,
+    "final_url": "https://onestop.txst.edu/registrar/student-registration.html",
+    "elapsed_ms": 591.6,
+    "ok": true
+  },
+  {
+    "id": "RES-06",
+    "name": "Academic Advising registration support",
+    "url": "https://advising.txst.edu/registration.html",
+    "status": 200,
+    "final_url": "https://advising.txst.edu/registration.html",
+    "elapsed_ms": 438.9,
+    "ok": true
+  },
+  {
+    "id": "RES-04",
+    "name": "Registration Holds",
+    "url": "https://onestop.txst.edu/registrar/student-registration/registration-holds.html",
+    "status": 200,
+    "final_url": "https://onestop.txst.edu/registrar/student-registration/registration-holds.html",
+    "elapsed_ms": 488.0,
+    "ok": true
+  },
+  {
+    "id": "RES-05",
+    "name": "Waitlist for a Course",
+    "url": "https://onestop.txst.edu/registrar/student-registration/waitlist.html",
+    "status": 200,
+    "final_url": "https://onestop.txst.edu/registrar/student-registration/waitlist.html",
+    "elapsed_ms": 171.9,
+    "ok": true
+  },
+  {
+    "id": "RES-07",
+    "name": "University Writing Center",
+    "url": "https://www.writingcenter.txst.edu/",
+    "status": 200,
+    "final_url": "https://www.writingcenter.txst.edu/",
+    "elapsed_ms": 368.5,
+    "ok": true
+  },
+  {
+    "id": "RES-08",
+    "name": "Meet with a Success Coach",
+    "url": "https://www.txst.edu/slac/coaching/appointments.html",
+    "status": 200,
+    "final_url": "https://www.txst.edu/slac/coaching/appointments.html",
+    "elapsed_ms": 141.2,
+    "ok": true
+  },
+  {
+    "id": "RES-09",
+    "name": "Student Learning Assistance Center",
+    "url": "https://www.txst.edu/slac.html",
+    "status": 200,
+    "final_url": "https://www.txst.edu/slac.html",
+    "elapsed_ms": 145.9,
+    "ok": true
+  },
+  {
+    "id": "RES-10",
+    "name": "Texas State Resources",
+    "url": "https://www.txst.edu/Resources.html",
+    "status": 200,
+    "final_url": "https://www.txst.edu/Resources.html",
+    "elapsed_ms": 164.6,
+    "ok": true
+  },
+  {
+    "id": "RES-11",
+    "name": "Campus Directory (university login required)",
+    "url": "https://services.txst.edu/TDClient/39/ITAC/Requests/Service/555/Campus-Directory",
+    "status": 200,
+    "final_url": "https://services.txst.edu/TDClient/39/ITAC/Requests/Service/555/Campus-Directory",
+    "elapsed_ms": 305.6,
+    "ok": true
+  }
+]

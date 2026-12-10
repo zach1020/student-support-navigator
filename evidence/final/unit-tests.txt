@@ -1,0 +1,334 @@
+
+> student-support-navigator@0.1.0 test
+> node --test tests/*.test.js
+
+TAP version 13
+# Subtest: content.js contains no duplicate catalog or resource keys
+ok 1 - content.js contains no duplicate catalog or resource keys
+  ---
+  duration_ms: 1.540041
+  type: 'test'
+  ...
+# Subtest: duplicate source-key check rejects overwritten IDs
+ok 2 - duplicate source-key check rejects overwritten IDs
+  ---
+  duration_ms: 0.122625
+  type: 'test'
+  ...
+# Subtest: index.html includes Student Success Hub integration link
+ok 3 - index.html includes Student Success Hub integration link
+  ---
+  duration_ms: 0.392959
+  type: 'test'
+  ...
+# Subtest: sign-in failure
+ok 4 - sign-in failure
+  ---
+  duration_ms: 0.725625
+  type: 'test'
+  ...
+# Subtest: working access
+ok 5 - working access
+  ---
+  duration_ms: 0.149916
+  type: 'test'
+  ...
+# Subtest: missing material
+ok 6 - missing material
+  ---
+  duration_ms: 0.0525
+  type: 'test'
+  ...
+# Subtest: enrolled missing course
+ok 7 - enrolled missing course
+  ---
+  duration_ms: 0.053875
+  type: 'test'
+  ...
+# Subtest: not enrolled
+ok 8 - not enrolled
+  ---
+  duration_ms: 0.062334
+  type: 'test'
+  ...
+# Subtest: enrollment unknown
+ok 9 - enrollment unknown
+  ---
+  duration_ms: 0.041125
+  type: 'test'
+  ...
+# Subtest: back restores selection and changed answer discards abandoned branch
+ok 10 - back restores selection and changed answer discards abandoned branch
+  ---
+  duration_ms: 0.483209
+  type: 'test'
+  ...
+# Subtest: restart and home erase answers
+ok 11 - restart and home erase answers
+  ---
+  duration_ms: 0.069791
+  type: 'test'
+  ...
+# Subtest: fallback from every question restores its originating answer
+ok 12 - fallback from every question restores its originating answer
+  ---
+  duration_ms: 0.271709
+  type: 'test'
+  ...
+# Subtest: invalid destination falls back
+ok 13 - invalid destination falls back
+  ---
+  duration_ms: 0.405
+  type: 'test'
+  ...
+# Subtest: invalid selection leaves state unchanged
+ok 14 - invalid selection leaves state unchanged
+  ---
+  duration_ms: 0.11825
+  type: 'test'
+  ...
+# Subtest: new session never restores previous answers
+ok 15 - new session never restores previous answers
+  ---
+  duration_ms: 0.054708
+  type: 'test'
+  ...
+# Subtest: all Canvas nodes resolve and terminate
+ok 16 - all Canvas nodes resolve and terminate
+  ---
+  duration_ms: 0.419417
+  type: 'test'
+  ...
+# Subtest: validator rejects dangling routes, cycles and unreachable content
+ok 17 - validator rejects dangling routes, cycles and unreachable content
+  ---
+  duration_ms: 1.067458
+  type: 'test'
+  ...
+# Subtest: each outcome references official HTTPS resources
+ok 18 - each outcome references official HTTPS resources
+  ---
+  duration_ms: 0.492625
+  type: 'test'
+  ...
+# Subtest: registration 1 reaches R-G1
+ok 19 - registration 1 reaches R-G1
+  ---
+  duration_ms: 0.88975
+  type: 'test'
+  ...
+# Subtest: registration 2 reaches R-G2
+ok 20 - registration 2 reaches R-G2
+  ---
+  duration_ms: 0.125458
+  type: 'test'
+  ...
+# Subtest: registration 0,0 reaches R-G3
+ok 21 - registration 0,0 reaches R-G3
+  ---
+  duration_ms: 0.050333
+  type: 'test'
+  ...
+# Subtest: registration 0,1 reaches R-G4
+ok 22 - registration 0,1 reaches R-G4
+  ---
+  duration_ms: 0.0445
+  type: 'test'
+  ...
+# Subtest: registration 0,2 reaches R-G4
+ok 23 - registration 0,2 reaches R-G4
+  ---
+  duration_ms: 0.110959
+  type: 'test'
+  ...
+# Subtest: academic 1 reaches R-A1
+ok 24 - academic 1 reaches R-A1
+  ---
+  duration_ms: 0.043459
+  type: 'test'
+  ...
+# Subtest: academic 2 reaches R-A2
+ok 25 - academic 2 reaches R-A2
+  ---
+  duration_ms: 0.104666
+  type: 'test'
+  ...
+# Subtest: academic 0,0 reaches R-A3
+ok 26 - academic 0,0 reaches R-A3
+  ---
+  duration_ms: 0.044792
+  type: 'test'
+  ...
+# Subtest: academic 0,1 reaches R-A4
+ok 27 - academic 0,1 reaches R-A4
+  ---
+  duration_ms: 0.299542
+  type: 'test'
+  ...
+# Subtest: academic 0,2 reaches R-A5
+ok 28 - academic 0,2 reaches R-A5
+  ---
+  duration_ms: 0.3705
+  type: 'test'
+  ...
+# Subtest: canvas switching clears previous answers
+ok 29 - canvas switching clears previous answers
+  ---
+  duration_ms: 0.121791
+  type: 'test'
+  ...
+# Subtest: registration switching clears previous answers
+ok 30 - registration switching clears previous answers
+  ---
+  duration_ms: 0.0385
+  type: 'test'
+  ...
+# Subtest: academic switching clears previous answers
+ok 31 - academic switching clears previous answers
+  ---
+  duration_ms: 0.029125
+  type: 'test'
+  ...
+# Subtest: every question supports fallback, back and scenario restart
+ok 32 - every question supports fallback, back and scenario restart
+  ---
+  duration_ms: 0.082292
+  type: 'test'
+  ...
+# Subtest: academic branch change discards subject answer
+ok 33 - academic branch change discards subject answer
+  ---
+  duration_ms: 0.0885
+  type: 'test'
+  ...
+# Subtest: invalid scenario leaves valid session intact
+ok 34 - invalid scenario leaves valid session intact
+  ---
+  duration_ms: 0.077208
+  type: 'test'
+  ...
+# Subtest: all three scenario graphs resolve and terminate
+ok 35 - all three scenario graphs resolve and terminate
+  ---
+  duration_ms: 1.242959
+  type: 'test'
+  ...
+# Subtest: non-integer and inherited array choices cannot mutate a session
+ok 36 - non-integer and inherited array choices cannot mutate a session
+  ---
+  duration_ms: 0.786625
+  type: 'test'
+  ...
+# Subtest: validator rejects cross-scenario route
+ok 37 - validator rejects cross-scenario route
+  ---
+  duration_ms: 0.686541
+  type: 'test'
+  ...
+# Subtest: validator rejects missing resource
+ok 38 - validator rejects missing resource
+  ---
+  duration_ms: 0.251792
+  type: 'test'
+  ...
+# Subtest: validator rejects unreachable result
+ok 39 - validator rejects unreachable result
+  ---
+  duration_ms: 0.187333
+  type: 'test'
+  ...
+# Subtest: validator rejects missing fallback
+ok 40 - validator rejects missing fallback
+  ---
+  duration_ms: 0.9865
+  type: 'test'
+  ...
+# Subtest: validator rejects empty action
+ok 41 - validator rejects empty action
+  ---
+  duration_ms: 0.254625
+  type: 'test'
+  ...
+# Subtest: validator rejects empty title
+ok 42 - validator rejects empty title
+  ---
+  duration_ms: 0.250542
+  type: 'test'
+  ...
+# Subtest: validator rejects malformed choices
+ok 43 - validator rejects malformed choices
+  ---
+  duration_ms: 0.132291
+  type: 'test'
+  ...
+# Subtest: validator rejects null choice
+ok 44 - validator rejects null choice
+  ---
+  duration_ms: 0.373208
+  type: 'test'
+  ...
+# Subtest: validator rejects empty choices
+ok 45 - validator rejects empty choices
+  ---
+  duration_ms: 0.541166
+  type: 'test'
+  ...
+# Subtest: validator rejects inherited destination
+ok 46 - validator rejects inherited destination
+  ---
+  duration_ms: 0.586083
+  type: 'test'
+  ...
+# Subtest: validator rejects unsafe resource URL http://itac.txst.edu/
+ok 47 - validator rejects unsafe resource URL http://itac.txst.edu/
+  ---
+  duration_ms: 0.241875
+  type: 'test'
+  ...
+# Subtest: validator rejects unsafe resource URL https://txst.edu.example.org/
+ok 48 - validator rejects unsafe resource URL https://txst.edu.example.org/
+  ---
+  duration_ms: 0.145333
+  type: 'test'
+  ...
+# Subtest: validator rejects unsafe resource URL not a URL
+ok 49 - validator rejects unsafe resource URL not a URL
+  ---
+  duration_ms: 0.1455
+  type: 'test'
+  ...
+# Subtest: validator rejects unsafe resource URL https://user:pass@itac.txst.edu/
+ok 50 - validator rejects unsafe resource URL https://user:pass@itac.txst.edu/
+  ---
+  duration_ms: 0.143458
+  type: 'test'
+  ...
+# Subtest: valid catalog including shared fallback passes
+ok 51 - valid catalog including shared fallback passes
+  ---
+  duration_ms: 0.465916
+  type: 'test'
+  ...
+# Subtest: inherited destination routes to fallback and remains reversible
+ok 52 - inherited destination routes to fallback and remains reversible
+  ---
+  duration_ms: 0.100584
+  type: 'test'
+  ...
+1..52
+# tests 52
+# suites 0
+# pass 52
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 70.76175
+
+
+
+> student-support-navigator@0.1.0 validate
+> node scripts/validate.mjs
+
+Catalog valid: three scenarios, eight questions, fifteen referrals, shared fallback, and zero duplicate source keys.
+
